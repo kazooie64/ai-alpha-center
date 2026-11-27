@@ -1,4 +1,4 @@
-![AI Alpha Center instrument illustration plotting four fictional price samples at their relative levels; it makes no signal or performance claim.](alpha-instrument.svg)
+![AI Alpha Center banner with a Greek alpha and an illustrative rising stock-price line, dashed moving average, and volume bars. No actual market data is shown.](alpha-instrument.svg)
 
 # AI Alpha Center
 
