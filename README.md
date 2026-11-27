@@ -1,13 +1,19 @@
-<h1>Alpha Engine</h1>
+# AI Alpha Center
 
-<p>Alpha Engine is a private research tool for stocks and crypto. Enter a ticker to explore its score and review a backtest that accounts for trading costs.</p>
+AI Alpha Center is the public home for Alpha Engine, a private research tool for stocks and crypto. It lets users inspect a ticker's score and review a backtest that accounts for trading costs. The engine code, research data, and validation tests remain private.
 
-<h2>Standalone example</h2>
+## Offline example
 
-<p>Run the public example with Python 3.6 or later. It uses four fictional prices to calculate the percentage change between each pair. A move from 100 to 105 produces <code>+5.00%</code>.</p>
+This standard-library-only example turns the synthetic prices `100 → 105 → 98 → 101` into successive percentage changes. Run [example.py](example.py) from the repository root with Python 3.6 or later; it needs no packages or network access.
 
-<pre><code>python example.py</code></pre>
+```bash
+python example.py
+```
+```text
+Simple returns using synthetic prices:
+100 -> 105: +5.00%
+105 ->  98: -6.67%
+ 98 -> 101: +3.06%
+```
 
-<p>The example runs offline using the Python standard library. Engine code, research data and validation tests are maintained privately.</p>
-
-<p>All rights reserved. See <a href="LICENSE">LICENSE</a>.</p>
+All rights reserved. See [LICENSE](LICENSE).
