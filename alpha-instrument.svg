@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 560" role="img" aria-labelledby="title desc">
+  <title id="title">AI Alpha Center research instrument</title>
+  <desc id="desc">A fictional four-sample price trace, labeled 100, 105, 98, and 101, sits inside a precise navy-and-cyan research instrument. It illustrates prices only, not a score, return, or performance claim.</desc>
+  <defs>
+    <linearGradient id="field" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#071426"/>
+      <stop offset="1" stop-color="#0c2037"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#102c47" stop-opacity=".94"/>
+      <stop offset="1" stop-color="#0a192c" stop-opacity=".98"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#284159" stroke-opacity=".38" stroke-width="1"/>
+      <circle cx="0" cy="0" r="1.5" fill="#48d9e8" fill-opacity=".36"/>
+    </pattern>
+    <filter id="glow" x="-.5" y="-.5" width="2" height="2">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1600" height="560" rx="24" fill="url(#field)"/>
+  <rect x="1" y="1" width="1598" height="558" rx="23" fill="url(#grid)" stroke="#31516b" stroke-width="2"/>
+  <path d="M42 86h1516" stroke="#31516b" stroke-width="1"/>
+  <path d="M500 87v386" stroke="#31516b" stroke-width="1" stroke-dasharray="4 8"/>
+
+  <g transform="translate(92 94)">
+    <circle cx="150" cy="150" r="111" fill="#09182a" stroke="#3a617a" stroke-width="2"/>
+    <circle cx="150" cy="150" r="92" fill="none" stroke="#1d4960" stroke-width="12"/>
+    <circle cx="150" cy="150" r="72" fill="none" stroke="#39c9de" stroke-opacity=".68" stroke-width="2" stroke-dasharray="2 10"/>
+    <path d="M150 46v27M150 227v27M46 150h27M227 150h27M77 77l19 19M204 204l19 19M223 77l-19 19M96 204l-19 19" stroke="#f3b85d" stroke-width="4" stroke-linecap="round"/>
+    <path d="M112 198l38-96 39 96m-62-34h47" fill="none" stroke="#d9faff" stroke-width="11" stroke-linecap="square" stroke-linejoin="miter"/>
+    <circle cx="150" cy="150" r="7" fill="#f3b85d" filter="url(#glow)"/>
+    <path d="M150 150C76 133 96 75 157 81s87 63 28 87-95 24-83 69" fill="none" stroke="#42d4e3" stroke-opacity=".48" stroke-width="2"/>
+    <circle cx="157" cy="81" r="5" fill="#42d4e3"/>
+    <circle cx="185" cy="168" r="5" fill="#f3b85d"/>
+    <circle cx="102" cy="237" r="5" fill="#42d4e3"/>
+  </g>
+  <text x="92" y="423" fill="#e2f7fb" font-family="Segoe UI, Arial, sans-serif" font-size="47" font-weight="700" letter-spacing="1">AI ALPHA</text>
+  <text x="92" y="477" fill="#e2f7fb" font-family="Segoe UI, Arial, sans-serif" font-size="47" font-weight="700" letter-spacing="1">CENTER</text>
+
+  <g transform="translate(560 104)">
+    <text x="0" y="23" fill="#a5c6d6" font-family="Consolas, monospace" font-size="23" font-weight="700" letter-spacing="2">FICTIONAL PRICE TRACE</text>
+    <rect x="0" y="43" width="800" height="343" rx="16" fill="url(#glass)" stroke="#315a73" stroke-width="2"/>
+    <rect x="1" y="44" width="798" height="341" rx="15" fill="url(#grid)" opacity=".76"/>
+    <g stroke="#57758a" stroke-opacity=".58" stroke-width="1">
+      <path d="M72 102H774M72 157H774M72 212H774M72 267H774M72 322H774"/>
+    </g>
+    <path d="M130 267L315 129L500 322L685 239" fill="none" stroke="#49d7e5" stroke-opacity=".17" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"/>
+    <path d="M130 267L315 129L500 322L685 239" fill="none" stroke="#53dce7" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <g stroke="#53dce7" stroke-width="2" opacity=".7">
+      <path d="M130 267v58M315 129v196M500 322v3M685 239v86" stroke-dasharray="3 6"/>
+    </g>
+    <g fill="#071426" stroke="#d9faff" stroke-width="3">
+      <circle cx="130" cy="267" r="9"/><circle cx="315" cy="129" r="9"/><circle cx="500" cy="322" r="9"/><circle cx="685" cy="239" r="9"/>
+    </g>
+    <g fill="#f3bd69" font-family="Consolas, monospace" font-size="24" font-weight="700" text-anchor="middle">
+      <text x="130" y="244">100</text><text x="315" y="106">105</text><text x="530" y="337">98</text><text x="685" y="216">101</text>
+    </g>
+  </g>
+  <g fill="#efbb68">
+    <circle cx="37" cy="34" r="3"/><circle cx="1563" cy="34" r="3"/><circle cx="37" cy="526" r="3"/><circle cx="1563" cy="526" r="3"/>
+  </g>
+</svg>

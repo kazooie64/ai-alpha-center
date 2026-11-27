@@ -1,6 +1,12 @@
+![AI Alpha Center instrument illustration plotting four fictional price samples at their relative levels; it makes no signal or performance claim.](alpha-instrument.svg)
+
 # AI Alpha Center
 
-AI Alpha Center is the public home for Alpha Engine, a private research tool for stocks and crypto. It lets users inspect a ticker's score and review a backtest that accounts for trading costs. The engine code, research data, and validation tests remain private.
+AI Alpha Center introduces Alpha Engine, a private research tool for stocks and crypto. The engine, market data, and validation tests remain private.
+
+[**See the public offline example ↓**](#offline-example)
+
+The example is standalone arithmetic on fictional prices, not Alpha Engine output. Alpha scores are research rankings, not forecasts; cost-aware backtests include modeled trading costs. Neither is a live-trading result or a promise of future performance.
 
 ## Offline example
 

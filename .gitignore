@@ -1,6 +1,7 @@
-# Ignore everything except the four public release files at the root.
+# Ignore everything except the public release files and the one README artwork.
 /*
 !/.gitignore
 !/LICENSE
 !/README.md
 !/example.py
+!/alpha-instrument.svg
