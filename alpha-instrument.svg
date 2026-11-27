@@ -1,21 +1,58 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 408" role="img" aria-labelledby="title desc">
   <title id="title">AI Alpha Center</title>
-  <desc id="desc">A Greek lowercase alpha beside an illustrative stock-price line that starts flat and rises with pullbacks. A dashed moving average and volume bars colored by direction accompany the line. No actual market data or performance is shown.</desc>
+  <desc id="desc">Greek alpha beside an illustrative closing-price line. Price opens sideways, dips, then climbs in uneven bursts. A dotted guide marks the last price; volume is shown below. No actual market data.</desc>
   <rect width="1200" height="408" fill="#f8f4eb"/>
-
-  <g fill="#23352b">
-    <text x="67" y="268" font-family="Georgia, 'Times New Roman', serif" font-size="292" font-style="italic">α</text>
-    <text x="77" y="335" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="600" letter-spacing=".7">AI Alpha Center</text>
+  <g fill="#23352b"><text x="67" y="268" font-family="Georgia, 'Times New Roman', serif" font-size="292" font-style="italic">α</text>
+    <text x="77" y="335" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="600" letter-spacing=".7">AI Alpha Center</text></g>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#626f64">
+    <path d="M389 263.2H1072" stroke="#dcded2" stroke-width="1.4"/><text x="1090" y="270.2">100</text>
+    <path d="M389 176.8H1072" stroke="#dcded2" stroke-width="1.4"/><text x="1090" y="183.8">106</text>
+    <path d="M389 90.4H1072" stroke="#dcded2" stroke-width="1.4"/><text x="1090" y="97.4">112</text>
   </g>
-
-  <g transform="translate(0 12)">
-    <path d="M458 94h676M458 161h676M458 228h676M458 343h676" fill="none" stroke="#dcd7cc" stroke-width="2"/>
-    <g stroke-width="13">
-      <path stroke="#a59b8b" d="M466 343v-11 M488 343v-15 M510 343v-12 M532 343v-19 M554 343v-14 M576 343v-25 M598 343v-31"/>
-      <path stroke="#638275" d="M620 343v-39 M664 343v-36 M686 343v-27 M730 343v-40 M752 343v-45 M818 343v-37 M840 343v-29 M862 343v-48 M906 343v-24 M928 343v-47 M950 343v-50 M994 343v-26 M1016 343v-53 M1060 343v-51 M1082 343v-41 M1126 343v-48"/>
-      <path stroke="#ad6f64" d="M642 343v-23 M708 343v-32 M774 343v-26 M796 343v-48 M884 343v-32 M972 343v-41 M1038 343v-33 M1104 343v-30"/>
-    </g>
-    <polyline points="466,222 488,222 510,222 532,222 554,222 576,222 598,222 620,217.2 642,213.8 664,206.4 686,198.2 708,191.8 730,186.2 752,176.2 774,172 796,172 818,166 840,161.8 862,156.6 884,151.6 906,141.8 928,131.8 950,121.2 972,118.2 994,111.6 1016,102.2 1038,98.6 1060,93.4 1082,83.2 1104,76.2 1126,69" fill="none" stroke="#867957" stroke-width="5" stroke-dasharray="12 11" stroke-linecap="round" stroke-linejoin="round"/>
-    <polyline points="466,222 488,222 510,222 532,222 554,222 576,222 598,222 620,198 642,205 664,185 686,181 708,190 730,170 752,155 774,164 796,181 818,160 840,149 862,129 884,139 906,132 928,110 950,96 972,114 994,106 1016,85 1038,92 1060,70 1082,63 1104,71 1126,49" fill="none" stroke="#284f3e" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M389 61.3H1072" stroke="#699580" stroke-width="1.7" stroke-dasharray="3 6"/>
+  <polyline points="395,248.8 399.3,248.8 403.6,248.8 408,248.8 412.3,248.8 416.6,245.9 420.9,247.6 425.3,246.8 429.6,247.6 433.9,251.4 438.2,249.2 442.5,247.1 446.9,244.6 451.2,247.4 455.5,243.5 459.8,245.9 464.2,244.5 468.5,247.6 472.8,248.9 477.1,246.9 481.5,246.2 485.8,242.8 490.1,244.5 494.4,243.6 498.7,244.9 503.1,242.3 507.4,247.1 511.7,245.8 516,244.5 520.4,248.1 524.7,254.4 529,251.7 533.3,254.3 537.6,265.4 542,261.5 546.3,267.8 550.6,269.2 554.9,277 559.3,271 563.6,262.5 567.9,260.6 572.2,250.7 576.5,256.1 580.9,248.1 585.2,245.8 589.5,243.2 593.8,249.1 598.2,243.6 602.5,243.3 606.8,239.3 611.1,222.2 615.5,228.2 619.8,227.1 624.1,204.9 628.4,209.6 632.7,196.5 637.1,192.8 641.4,185.2 645.7,188.5 650,199.7 654.4,202 658.7,195.7 663,209.3 667.3,205.3 671.6,204.6 676,196.1 680.3,201.1 684.6,189.6 688.9,188.3 693.3,194.4 697.6,177.7 701.9,168.2 706.2,168.6 710.5,163.4 714.9,173.6 719.2,176.2 723.5,176.4 727.8,191.9 732.2,187.3 736.5,193.4 740.8,196.1 745.1,201.6 749.5,191.1 753.8,192.1 758.1,193.4 762.4,178.5 766.7,183.9 771.1,176.7 775.4,175.1 779.7,162.8 784,166 788.4,155.3 792.7,154 797,142.5 801.3,145.7 805.6,137.6 810,139.4 814.3,146.3 818.6,137.8 822.9,141.1 827.3,140.1 831.6,133.2 835.9,139.9 840.2,134.9 844.5,135.9 848.9,144.1 853.2,151.9 857.5,149.3 861.8,150.9 866.2,157.2 870.5,149.6 874.8,142 879.1,140.9 883.5,146.1 887.8,132.9 892.1,131.6 896.4,130.6 900.7,120.6 905.1,123.5 909.4,118.6 913.7,117.6 918,90.7 922.4,101.6 926.7,95.9 931,94.1 935.3,81.6 939.6,84.8 944,90.5 948.3,92.3 952.6,88.2 956.9,102.6 961.3,106.7 965.6,108.4 969.9,115.7 974.2,110.4 978.5,114.6 982.9,113.6 987.2,104.7 991.5,108.8 995.8,100.2 1000.2,97.9 1004.5,100.9 1008.8,88 1013.1,81.9 1017.5,81.5 1021.8,71.1 1026.1,74.4 1030.4,69.1 1034.7,71.2 1039.1,75 1043.4,72 1047.7,73.6 1052,71.5 1056.4,65.6 1060.7,67.9 1065,61.3" fill="none" stroke="#126541" stroke-width="3.6" stroke-linejoin="round"/>
+  <circle cx="1065" cy="61.3" r="5.1" fill="#126541"/>
+  <rect x="1081" y="47.3" width="86" height="29" rx="5" fill="#e0ecde"/><text x="1124" y="67.3" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="600" fill="#245d40">114.02</text>
+  <path d="M389 355H1072" stroke="#d6d8cc" stroke-width="1.5"/>
+  <g>
+    <path d="M401.5 354v-9" stroke="#a2a496" stroke-width="10.8"/>
+    <path d="M418.8 354v-17.6" stroke="#86ab94" stroke-width="10.8"/>
+    <path d="M436.1 354v-24.9" stroke="#86ab94" stroke-width="10.8"/>
+    <path d="M453.4 354v-17.5" stroke="#c99083" stroke-width="10.8"/>
+    <path d="M470.6 354v-24" stroke="#c99083" stroke-width="10.8"/>
+    <path d="M487.9 354v-16.1" stroke="#86ab94" stroke-width="10.8"/>
+    <path d="M505.2 354v-23.3" stroke="#c99083" stroke-width="10.8"/>
+    <path d="M522.5 354v-21" stroke="#c99083" stroke-width="10.8"/>
+    <path d="M539.8 354v-30.2" stroke="#c99083" stroke-width="10.8"/>
+    <path d="M557.1 354v-39.1" stroke="#86ab94" stroke-width="10.8"/>
+    <path d="M574.4 354v-28.3" stroke="#86ab94" stroke-width="10.8"/>
+    <path d="M591.7 354v-15.3" stroke="#86ab94" stroke-width="10.8"/>
+    <path d="M609 354v-35.1" stroke="#86ab94" stroke-width="10.8"/>
+    <path d="M626.3 354v-51.6" stroke="#86ab94" stroke-width="10.8"/>
+    <path d="M643.5 354v-28.1" stroke="#c99083" stroke-width="10.8"/>
+    <path d="M660.8 354v-33.4" stroke="#c99083" stroke-width="10.8"/>
+    <path d="M678.1 354v-27.5" stroke="#86ab94" stroke-width="10.8"/>
+    <path d="M695.4 354v-43.7" stroke="#86ab94" stroke-width="10.8"/>
+    <path d="M712.7 354v-24.6" stroke="#c99083" stroke-width="10.8"/>
+    <path d="M730 354v-49.3" stroke="#c99083" stroke-width="10.8"/>
+    <path d="M747.3 354v-21.5" stroke="#86ab94" stroke-width="10.8"/>
+    <path d="M764.6 354v-33.1" stroke="#86ab94" stroke-width="10.8"/>
+    <path d="M781.9 354v-28.8" stroke="#86ab94" stroke-width="10.8"/>
+    <path d="M799.2 354v-31.8" stroke="#86ab94" stroke-width="10.8"/>
+    <path d="M816.5 354v-17.7" stroke="#c99083" stroke-width="10.8"/>
+    <path d="M833.7 354v-22.2" stroke="#86ab94" stroke-width="10.8"/>
+    <path d="M851 354v-23.4" stroke="#c99083" stroke-width="10.8"/>
+    <path d="M868.3 354v-28.8" stroke="#86ab94" stroke-width="10.8"/>
+    <path d="M885.6 354v-34.1" stroke="#86ab94" stroke-width="10.8"/>
+    <path d="M902.9 354v-24.8" stroke="#86ab94" stroke-width="10.8"/>
+    <path d="M920.2 354v-59.3" stroke="#86ab94" stroke-width="10.8"/>
+    <path d="M937.5 354v-24.3" stroke="#86ab94" stroke-width="10.8"/>
+    <path d="M954.8 354v-35.6" stroke="#c99083" stroke-width="10.8"/>
+    <path d="M972.1 354v-18.6" stroke="#c99083" stroke-width="10.8"/>
+    <path d="M989.4 354v-30.1" stroke="#86ab94" stroke-width="10.8"/>
+    <path d="M1006.6 354v-28.2" stroke="#86ab94" stroke-width="10.8"/>
+    <path d="M1023.9 354v-28.2" stroke="#86ab94" stroke-width="10.8"/>
+    <path d="M1041.2 354v-13.4" stroke="#c99083" stroke-width="10.8"/>
+    <path d="M1058.5 354v-25.2" stroke="#86ab94" stroke-width="10.8"/>
   </g>
 </svg>

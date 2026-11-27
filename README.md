@@ -1,4 +1,4 @@
-![AI Alpha Center banner with a Greek alpha and an illustrative rising stock-price line, dashed moving average, and volume bars. No actual market data is shown.](alpha-instrument.svg)
+![Greek alpha beside an illustrative stock chart: a quiet open, a dip, and a jagged climb. A dotted guide marks the final price above green and red volume bars. Not actual market data.](alpha-instrument.svg)
 
 # AI Alpha Center
 
